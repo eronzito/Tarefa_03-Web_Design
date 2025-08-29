@@ -1,0 +1,77 @@
+<!DOCTYPE html> <!-- Define o tipo de documento para html-->
+<html lang="pt-BR"> <!--define a linguagem para portugues brasil-->
+<head> <!--inicio do cabeçalho-->
+    <meta charset="utf-8"> <!-- define o padrao de caracters-->
+    <title> site </title> <!--nome do site-->
+    <link rel="stylesheet" href="style.css"> <!-- estabelece conexao com o codigo .css-->
+</head>
+<body> <!-- inicio do corpo-->
+    <header> <!-- inicio da introducao-->
+        <h1 align="center"> Titulo principal (H1) - centralizado </h1>
+        <h2 align="left"> Subtitulo (H2) - alinhado a direita </h2>
+        <h3 align="right"> Seção (H3) - ainhado a esquerda </h3>
+        <h4> Subseção - (H4) </h4>
+        <h5> Detalhe - (H5) </h5>
+        <h6> Nota - (H6) </h6>
+    </header> <!-- h1-h6 titulos que vao diminuindo de tamanho respectivamente-->
+
+    <nav> <!-- inicio da secao de navegacao (bloco)-->
+        <p> <!-- paragrafo -->
+            <a href="#posts"> Posts </a> | <!--href + <a> faz que a palavra vire um link-->
+            <a href="#lateral"> Lateral</a> | 
+            <a href="#rodape"> Rodapé </a>
+        </p>
+    </nav>
+
+<section id="posts"> <!-- inicio da secao posts-->
+    <article class="post"> <!-- artigo de classe post criado-->
+        <header>
+            <h2>Meu Blog - Primeiro Post</h2> <!--titulo do artigo-->
+        </header>
+
+
+    <p>
+        Este é um parágrafo com 
+        <strong>negrito,</strong> <!--strong deixa em negrito-->
+        <em>itálico,</em> <!--em deixa em italico-->
+        <span style="text-decoration: underline;">sublinhado,</span>, <!--span style permite a configuracao do texto em estile css-->
+        <span style="text-decoration: line-through;">riscado,</span>,
+        além de exemplos de
+        <sub>subscrito</sub> <!--sub em subscrito-->
+        e
+        <sup>sobrescrito</sup> <!--sup em sobrescrito-->
+
+    </p>
+
+        <p style="color: blue; font-size: larger;"> <!--p style permite a personalizacao do texto em css tambem-->
+                Texto grande azul.
+            </p>
+
+    </article>
+</section>
+
+    <div class="center"> <!--essa classe foi configurada no style.css atraves da conexao feita no inicio do codigo-->
+        Este texto está centralizado.
+    </div>
+
+    <p style="text-align: justify;"> <!--paragrafo com estilo alinhado-->
+        textooooooooooooooooooooooooooooooooooooooo bemmmmmmmmmm <br> grannnnnnnnnnndeeeeeeeeee <!--texto com break para pular prox paragrafo-->
+    </p>
+
+    <aside id="lateral"> <!-- conteudo lateral, separado do principal-->
+        <h3>
+            Conteudo relacionado:
+        </h3>
+        <p>
+                explicacao plausivel
+        </p>
+    </aside>
+
+    <footer id="rodape"> <!-- basicamente o rodape -->
+        <p>
+            © 2025 – Exemplo didático de HTML da Aula
+        </p>
+    </footer>
+
+</body>
+</html>
